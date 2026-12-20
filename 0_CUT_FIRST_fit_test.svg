@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="5.4in" height="2.7in" viewBox="0 0 5.4 2.7">
+<path stroke="#ff0000" stroke-width="0.01" fill="none" d="M0.2,0.2 L1.15,0.2 L1.15,0.8 L1.25,0.8 L1.25,0.2 L2.146,0.2 L2.146,0.8 L2.254,0.8 L2.254,0.2 L3.142,0.2 L3.142,0.8 L3.258,0.8 L3.258,0.2 L4.138,0.2 L4.138,0.8 L4.262,0.8 L4.262,0.2 L5.2,0.2 L5.2,1.5 L0.2,1.5 Z"/>
+<circle stroke="#ff0000" stroke-width="0.01" fill="none" cx="1.2" cy="1.15" r="0.04"/>
+<circle stroke="#ff0000" stroke-width="0.01" fill="none" cx="2.12" cy="1.15" r="0.04"/>
+<circle stroke="#ff0000" stroke-width="0.01" fill="none" cx="2.28" cy="1.15" r="0.04"/>
+<circle stroke="#ff0000" stroke-width="0.01" fill="none" cx="3.04" cy="1.15" r="0.04"/>
+<circle stroke="#ff0000" stroke-width="0.01" fill="none" cx="3.2" cy="1.15" r="0.04"/>
+<circle stroke="#ff0000" stroke-width="0.01" fill="none" cx="3.36" cy="1.15" r="0.04"/>
+<circle stroke="#ff0000" stroke-width="0.01" fill="none" cx="3.96" cy="1.15" r="0.04"/>
+<circle stroke="#ff0000" stroke-width="0.01" fill="none" cx="4.12" cy="1.15" r="0.04"/>
+<circle stroke="#ff0000" stroke-width="0.01" fill="none" cx="4.28" cy="1.15" r="0.04"/>
+<circle stroke="#ff0000" stroke-width="0.01" fill="none" cx="4.44" cy="1.15" r="0.04"/>
+<rect stroke="#ff0000" stroke-width="0.01" fill="none" x="0.2" y="1.7" width="1.5" height="0.8"/>
+<path stroke="#0000ff" stroke-width="0.01" fill="none" d="M0.425,1.13 L0.425,1.27 L0.509,1.27"/>
+<path stroke="#0000ff" stroke-width="0.01" fill="none" d="M0.558,1.13 L0.558,1.27 L0.642,1.27"/>
+<path stroke="#0000ff" stroke-width="0.01" fill="none" d="M0.691,1.13 L0.775,1.13 L0.775,1.27 L0.691,1.27"/>
+<path stroke="#0000ff" stroke-width="0.01" fill="none" d="M0.691,1.2 L0.775,1.2"/>
+<path stroke="#0000ff" stroke-width="0.01" fill="none" d="M0.775,2.03 L0.859,2.03"/>
+<path stroke="#0000ff" stroke-width="0.01" fill="none" d="M0.817,2.03 L0.817,2.17"/>
+<path stroke="#0000ff" stroke-width="0.01" fill="none" d="M0.95,2.17 L0.95,2.03"/>
+<path stroke="#0000ff" stroke-width="0.01" fill="none" d="M0.922,2.058 L0.95,2.03"/>
+<path stroke="#0000ff" stroke-width="0.01" fill="none" d="M1.041,2.17 L1.125,2.17 L1.125,2.03 L1.041,2.03 L1.041,2.17"/>
+</svg>
