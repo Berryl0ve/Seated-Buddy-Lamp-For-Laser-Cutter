@@ -65,6 +65,7 @@ you assemble; it's the best map of where each piece goes.
 - Fine sandpaper (220 grit) or a sanding stick
 - Tweezers (helpful for the mini buddy's tiny arm pieces)
 - Calipers (optional, for measuring the plywood)
+- Hammer (will be helpful when putting pieces togather)
 
 ---
 
