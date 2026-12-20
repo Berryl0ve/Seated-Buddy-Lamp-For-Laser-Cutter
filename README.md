@@ -1,4 +1,4 @@
-# Sliceform Buddy Lamp
+# Seated Buddy Lamp
 
 A slot-together wooden figure that sits on a shelf or table edge with its knees up. Its round
 head is a lampshade with an LED bulb inside. There is also a 60% **mini buddy** (unlit) to sit
